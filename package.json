@@ -1,0 +1,24 @@
+{
+  "name": "storymap-sundarbans",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sdm-for-all/storymap-sundarbans.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sdm-for-all/storymap-sundarbans/issues"
+  },
+  "homepage": "https://github.com/sdm-for-all/storymap-sundarbans#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

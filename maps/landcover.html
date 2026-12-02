@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_112b5ea66c0a083382c544daacfd0e09 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+    
+            
+                <style>
+                    .leaflet-image-layer {
+                        /* old android/safari*/
+                        image-rendering: -webkit-optimize-contrast;
+                        image-rendering: crisp-edges; /* safari */
+                        image-rendering: pixelated; /* chrome */
+                        image-rendering: -moz-crisp-edges; /* firefox */
+                        image-rendering: -o-crisp-edges; /* opera */
+                        -ms-interpolation-mode: nearest-neighbor; /* ie */
+                    }
+                </style>
+            
+        
+</head>
+<body>
+    
+    <div style="position:absolute;z-index:9998;right:8px;bottom:28px;max-width:260px;background:rgba(255,255,255,.9);padding:6px 9px;border-radius:5px;font:12px sans-serif;color:#222"><b>ESA WorldCover 2021 (v200)</b>, Zanaga et al. 2022<br><div><span style="display:inline-block;width:11px;height:11px;background:#006400;margin-right:5px"></span>Tree cover</div><div><span style="display:inline-block;width:11px;height:11px;background:#ffbb22;margin-right:5px"></span>Shrubland</div><div><span style="display:inline-block;width:11px;height:11px;background:#ffff4c;margin-right:5px"></span>Grassland</div><div><span style="display:inline-block;width:11px;height:11px;background:#f096ff;margin-right:5px"></span>Cropland</div><div><span style="display:inline-block;width:11px;height:11px;background:#fa0000;margin-right:5px"></span>Built-up</div><div><span style="display:inline-block;width:11px;height:11px;background:#b4b4b4;margin-right:5px"></span>Bare / sparse</div><div><span style="display:inline-block;width:11px;height:11px;background:#f0f0f0;margin-right:5px"></span>Snow / ice</div><div><span style="display:inline-block;width:11px;height:11px;background:#0064c8;margin-right:5px"></span>Permanent water</div><div><span style="display:inline-block;width:11px;height:11px;background:#0096a0;margin-right:5px"></span>Herbaceous wetland</div><div><span style="display:inline-block;width:11px;height:11px;background:#00cf75;margin-right:5px"></span>Mangroves</div><div><span style="display:inline-block;width:11px;height:11px;background:#fae6a0;margin-right:5px"></span>Moss / lichen</div></div>
+    
+            <div class="folium-map" id="map_112b5ea66c0a083382c544daacfd0e09" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_112b5ea66c0a083382c544daacfd0e09 = L.map(
+                "map_112b5ea66c0a083382c544daacfd0e09",
+                {
+                    center: [21.95, 89.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_19383d07793aa45f94fc501adbff2215 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Esri, DeLorme, NAVTEQ",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_19383d07793aa45f94fc501adbff2215.addTo(map_112b5ea66c0a083382c544daacfd0e09);
+        
+    
+            var tile_layer_4b5598ffbca3fd19f3ced23071288a22 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4b5598ffbca3fd19f3ced23071288a22.addTo(map_112b5ea66c0a083382c544daacfd0e09);
+        
+    
+            var tile_layer_a48b050dc3cd5a011149eba7aaa0e864 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            L.control.fullscreen(
+                {
+  "position": "topleft",
+  "title": "Full Screen",
+  "titleCancel": "Exit Full Screen",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_112b5ea66c0a083382c544daacfd0e09);
+        
+    
+            var image_overlay_88571774bd25f8085c88d106973f03ba = L.imageOverlay(
+                "landcover.png",
+                [[21.4, 88.0], [22.7, 90.0]],
+                {
+  "opacity": 0.8,
+}
+            );
+        
+    
+            image_overlay_88571774bd25f8085c88d106973f03ba.addTo(map_112b5ea66c0a083382c544daacfd0e09);
+        
+    
+            var layer_control_4577b7280ae339cb45befef93cea6c9f_layers = {
+                base_layers : {
+                    "Light basemap" : tile_layer_19383d07793aa45f94fc501adbff2215,
+                    "Satellite (Esri)" : tile_layer_4b5598ffbca3fd19f3ced23071288a22,
+                    "OpenStreetMap" : tile_layer_a48b050dc3cd5a011149eba7aaa0e864,
+                },
+                overlays :  {
+                    "ESA WorldCover 2021" : image_overlay_88571774bd25f8085c88d106973f03ba,
+                },
+            };
+            let layer_control_4577b7280ae339cb45befef93cea6c9f = L.control.layers(
+                layer_control_4577b7280ae339cb45befef93cea6c9f_layers.base_layers,
+                layer_control_4577b7280ae339cb45befef93cea6c9f_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_112b5ea66c0a083382c544daacfd0e09);
+
+        
+</script>
+</html>
