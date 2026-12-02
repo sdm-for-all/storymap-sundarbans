@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_112b5ea66c0a083382c544daacfd0e09 {
+                #map_588f5de200d116d6aec178bb9947d6da {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -72,14 +72,14 @@
     
     <div style="position:absolute;z-index:9998;right:8px;bottom:28px;max-width:260px;background:rgba(255,255,255,.9);padding:6px 9px;border-radius:5px;font:12px sans-serif;color:#222"><b>ESA WorldCover 2021 (v200)</b>, Zanaga et al. 2022<br><div><span style="display:inline-block;width:11px;height:11px;background:#006400;margin-right:5px"></span>Tree cover</div><div><span style="display:inline-block;width:11px;height:11px;background:#ffbb22;margin-right:5px"></span>Shrubland</div><div><span style="display:inline-block;width:11px;height:11px;background:#ffff4c;margin-right:5px"></span>Grassland</div><div><span style="display:inline-block;width:11px;height:11px;background:#f096ff;margin-right:5px"></span>Cropland</div><div><span style="display:inline-block;width:11px;height:11px;background:#fa0000;margin-right:5px"></span>Built-up</div><div><span style="display:inline-block;width:11px;height:11px;background:#b4b4b4;margin-right:5px"></span>Bare / sparse</div><div><span style="display:inline-block;width:11px;height:11px;background:#f0f0f0;margin-right:5px"></span>Snow / ice</div><div><span style="display:inline-block;width:11px;height:11px;background:#0064c8;margin-right:5px"></span>Permanent water</div><div><span style="display:inline-block;width:11px;height:11px;background:#0096a0;margin-right:5px"></span>Herbaceous wetland</div><div><span style="display:inline-block;width:11px;height:11px;background:#00cf75;margin-right:5px"></span>Mangroves</div><div><span style="display:inline-block;width:11px;height:11px;background:#fae6a0;margin-right:5px"></span>Moss / lichen</div></div>
     
-            <div class="folium-map" id="map_112b5ea66c0a083382c544daacfd0e09" ></div>
+            <div class="folium-map" id="map_588f5de200d116d6aec178bb9947d6da" ></div>
         
 </body>
 <script>
     
     
-            var map_112b5ea66c0a083382c544daacfd0e09 = L.map(
-                "map_112b5ea66c0a083382c544daacfd0e09",
+            var map_588f5de200d116d6aec178bb9947d6da = L.map(
+                "map_588f5de200d116d6aec178bb9947d6da",
                 {
                     center: [21.95, 89.0],
                     crs: L.CRS.EPSG3857,
@@ -96,7 +96,7 @@
 
         
     
-            var tile_layer_19383d07793aa45f94fc501adbff2215 = L.tileLayer(
+            var tile_layer_d15be0df10baf3091b521ee98b389023 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -113,10 +113,10 @@
             );
         
     
-            tile_layer_19383d07793aa45f94fc501adbff2215.addTo(map_112b5ea66c0a083382c544daacfd0e09);
+            tile_layer_d15be0df10baf3091b521ee98b389023.addTo(map_588f5de200d116d6aec178bb9947d6da);
         
     
-            var tile_layer_4b5598ffbca3fd19f3ced23071288a22 = L.tileLayer(
+            var tile_layer_aa3ea7c960fa234b818f67be6c15fa50 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -133,10 +133,10 @@
             );
         
     
-            tile_layer_4b5598ffbca3fd19f3ced23071288a22.addTo(map_112b5ea66c0a083382c544daacfd0e09);
+            tile_layer_aa3ea7c960fa234b818f67be6c15fa50.addTo(map_588f5de200d116d6aec178bb9947d6da);
         
     
-            var tile_layer_a48b050dc3cd5a011149eba7aaa0e864 = L.tileLayer(
+            var tile_layer_42042308c6076e63f9bbbf6790f7e8e4 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -160,10 +160,10 @@
   "titleCancel": "Exit Full Screen",
   "forceSeparateButton": false,
 }
-            ).addTo(map_112b5ea66c0a083382c544daacfd0e09);
+            ).addTo(map_588f5de200d116d6aec178bb9947d6da);
         
     
-            var image_overlay_88571774bd25f8085c88d106973f03ba = L.imageOverlay(
+            var image_overlay_a11b0e1c91f3f33e2fcc900babcdbd8b = L.imageOverlay(
                 "landcover.png",
                 [[21.4, 88.0], [22.7, 90.0]],
                 {
@@ -172,28 +172,28 @@
             );
         
     
-            image_overlay_88571774bd25f8085c88d106973f03ba.addTo(map_112b5ea66c0a083382c544daacfd0e09);
+            image_overlay_a11b0e1c91f3f33e2fcc900babcdbd8b.addTo(map_588f5de200d116d6aec178bb9947d6da);
         
     
-            var layer_control_4577b7280ae339cb45befef93cea6c9f_layers = {
+            var layer_control_cba59076809784f1935c18dcd1e0329a_layers = {
                 base_layers : {
-                    "Light basemap" : tile_layer_19383d07793aa45f94fc501adbff2215,
-                    "Satellite (Esri)" : tile_layer_4b5598ffbca3fd19f3ced23071288a22,
-                    "OpenStreetMap" : tile_layer_a48b050dc3cd5a011149eba7aaa0e864,
+                    "Light basemap" : tile_layer_d15be0df10baf3091b521ee98b389023,
+                    "Satellite (Esri)" : tile_layer_aa3ea7c960fa234b818f67be6c15fa50,
+                    "OpenStreetMap" : tile_layer_42042308c6076e63f9bbbf6790f7e8e4,
                 },
                 overlays :  {
-                    "ESA WorldCover 2021" : image_overlay_88571774bd25f8085c88d106973f03ba,
+                    "ESA WorldCover 2021" : image_overlay_a11b0e1c91f3f33e2fcc900babcdbd8b,
                 },
             };
-            let layer_control_4577b7280ae339cb45befef93cea6c9f = L.control.layers(
-                layer_control_4577b7280ae339cb45befef93cea6c9f_layers.base_layers,
-                layer_control_4577b7280ae339cb45befef93cea6c9f_layers.overlays,
+            let layer_control_cba59076809784f1935c18dcd1e0329a = L.control.layers(
+                layer_control_cba59076809784f1935c18dcd1e0329a_layers.base_layers,
+                layer_control_cba59076809784f1935c18dcd1e0329a_layers.overlays,
                 {
   "position": "topright",
   "collapsed": true,
   "autoZIndex": true,
 }
-            ).addTo(map_112b5ea66c0a083382c544daacfd0e09);
+            ).addTo(map_588f5de200d116d6aec178bb9947d6da);
 
         
 </script>

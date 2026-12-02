@@ -3,9 +3,9 @@ title: Sundarbans Storymap
 ---
 
 <style>
-  .map-embed { width: 100%; height: 480px; border: 1px solid #ccc; border-radius: 4px; }
+  .map-embed { width: 100%; height: 400px; border: 1px solid #ccc; border-radius: 4px; }
   .map-caption { font-size: 0.85em; color: #666; margin: 0.3em 0 1.5em; }
-  @media (max-width: 600px) { .map-embed { height: 340px; } }
+  @media (max-width: 600px) { .map-embed { height: 400px; } }
 </style>
 
 # Birds of the Sundarbans
@@ -16,7 +16,7 @@ The Sundarbans are best known for tigers. Birds get far less attention, even tho
 
 ## The Sundarbans at a glance
 
-{% include "maps/overview.html" %}
+<iframe class="map-embed" src="{{ '/maps/overview.html' | url }}" title="The Sundarbans overview" loading="lazy"></iframe>
 <p class="map-caption">Map 1. The Sundarbans, with protected areas and landmarks.</p>
 
 The Sundarbans is the largest single block of mangrove forest in the world. It covers about 10,000 km², roughly 60% in Bangladesh and 40% in India, in the Ganges delta on the northern coast of the Bay of Bengal (Chowdhury, 2020). The Bangladesh side was inscribed as a World Heritage site in 1997 (IUCN World Heritage Outlook, n.d.). Most of the forest is flooded by tides twice a day, and freshwater flow rises in the monsoon and falls in the dry season (Chowdhury, 2020).

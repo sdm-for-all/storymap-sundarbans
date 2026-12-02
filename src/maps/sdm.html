@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_1fa85f52ab44716c26ab15881bb60056 {
+                #map_1d826310d2bd367d5b384e286829c7d8 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -57,14 +57,14 @@
     
     <div style="position:absolute;z-index:9998;right:8px;bottom:28px;max-width:260px;background:rgba(255,255,255,.9);padding:6px 9px;border-radius:5px;font:12px sans-serif;color:#222">Modelled habitat suitability. <i>[TODO: method, data, colour legend]</i></div>
     
-            <div class="folium-map" id="map_1fa85f52ab44716c26ab15881bb60056" ></div>
+            <div class="folium-map" id="map_1d826310d2bd367d5b384e286829c7d8" ></div>
         
 </body>
 <script>
     
     
-            var map_1fa85f52ab44716c26ab15881bb60056 = L.map(
-                "map_1fa85f52ab44716c26ab15881bb60056",
+            var map_1d826310d2bd367d5b384e286829c7d8 = L.map(
+                "map_1d826310d2bd367d5b384e286829c7d8",
                 {
                     center: [21.95, 89.0],
                     crs: L.CRS.EPSG3857,
@@ -81,7 +81,7 @@
 
         
     
-            var tile_layer_7dc8a7d2d06624e9c208adc2c3cdd008 = L.tileLayer(
+            var tile_layer_3fa2c461a42f903957b973bca56706d2 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -98,10 +98,10 @@
             );
         
     
-            tile_layer_7dc8a7d2d06624e9c208adc2c3cdd008.addTo(map_1fa85f52ab44716c26ab15881bb60056);
+            tile_layer_3fa2c461a42f903957b973bca56706d2.addTo(map_1d826310d2bd367d5b384e286829c7d8);
         
     
-            var tile_layer_3e881b3158af4881526fa8b8cd9ecda3 = L.tileLayer(
+            var tile_layer_534b7f815058ba5a949b6cca189cd07f = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -118,10 +118,10 @@
             );
         
     
-            tile_layer_3e881b3158af4881526fa8b8cd9ecda3.addTo(map_1fa85f52ab44716c26ab15881bb60056);
+            tile_layer_534b7f815058ba5a949b6cca189cd07f.addTo(map_1d826310d2bd367d5b384e286829c7d8);
         
     
-            var tile_layer_6a3c1a544522aa6eef6eba58fd60c4f6 = L.tileLayer(
+            var tile_layer_d5ffb340b1aeb63698bbb2eb6ab46b26 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -145,27 +145,27 @@
   "titleCancel": "Exit Full Screen",
   "forceSeparateButton": false,
 }
-            ).addTo(map_1fa85f52ab44716c26ab15881bb60056);
+            ).addTo(map_1d826310d2bd367d5b384e286829c7d8);
         
     
-            var layer_control_7fa0152c0d434e5f3ac5c6f77512e85f_layers = {
+            var layer_control_0733225b41266ed623b8a1f8c38f4768_layers = {
                 base_layers : {
-                    "Light basemap" : tile_layer_7dc8a7d2d06624e9c208adc2c3cdd008,
-                    "Satellite (Esri)" : tile_layer_3e881b3158af4881526fa8b8cd9ecda3,
-                    "OpenStreetMap" : tile_layer_6a3c1a544522aa6eef6eba58fd60c4f6,
+                    "Light basemap" : tile_layer_3fa2c461a42f903957b973bca56706d2,
+                    "Satellite (Esri)" : tile_layer_534b7f815058ba5a949b6cca189cd07f,
+                    "OpenStreetMap" : tile_layer_d5ffb340b1aeb63698bbb2eb6ab46b26,
                 },
                 overlays :  {
                 },
             };
-            let layer_control_7fa0152c0d434e5f3ac5c6f77512e85f = L.control.layers(
-                layer_control_7fa0152c0d434e5f3ac5c6f77512e85f_layers.base_layers,
-                layer_control_7fa0152c0d434e5f3ac5c6f77512e85f_layers.overlays,
+            let layer_control_0733225b41266ed623b8a1f8c38f4768 = L.control.layers(
+                layer_control_0733225b41266ed623b8a1f8c38f4768_layers.base_layers,
+                layer_control_0733225b41266ed623b8a1f8c38f4768_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_1fa85f52ab44716c26ab15881bb60056);
+            ).addTo(map_1d826310d2bd367d5b384e286829c7d8);
 
         
 </script>

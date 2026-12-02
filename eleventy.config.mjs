@@ -1,4 +1,5 @@
 export default function (eleventyConfig) {
+  eleventyConfig.addPassthroughCopy({ "src/maps": "maps" });
   return {
     dir: {
       input: "src",
